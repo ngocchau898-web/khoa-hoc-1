@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phiếu Bài Tập Nấm</title>
+    <style>
+        :root { --main-green: #4CAF50; --dark-green: #1b5e20; --accent-orange: #ff9800; }
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; background: #f0f4f1; margin: 0; padding: 10px; line-height: 1.6; }
+        .container { max-width: 900px; margin: auto; background: white; padding: 20px; border-radius: 20px; border: 4px solid var(--main-green); box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+        h1 { text-align: center; color: var(--dark-green); text-transform: uppercase; font-size: 1.3rem; margin-bottom: 20px; }
+
+        .student-info { margin-bottom: 20px; padding: 15px; background: #e8f5e9; border-radius: 10px; display: flex; gap: 15px; align-items: center; }
+        .info-group { display: flex; align-items: center; gap: 8px; flex: 1; }
+        .student-info input { padding: 8px; border: 1px solid var(--main-green); border-radius: 5px; width: 100%; }
+        .student-info label { font-weight: bold; color: #2e7d32; white-space: nowrap; }
+
+        .question { margin-bottom: 20px; padding: 15px; border: 1px solid #e0e0e0; border-radius: 15px; background: #fff; }
+        label.q-label { font-weight: bold; color: #2e7d32; display: block; margin-bottom: 12px; }
+
+        .video-container { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 10px; background: #000; margin-bottom: 20px; }
+        .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
+
+        .table-wrapper { overflow-x: auto; }
+        table { width: 100%; border-collapse: collapse; min-width: 550px; table-layout: fixed; }
+        th { background: #81c784; color: white; padding: 8px; border: 1px solid #ccc; font-size: 12px; }
+        td { border: 1px solid #ddd; padding: 2px; text-align: center; height: 45px; }
+        .mushroom-thumb { width: 45px; height: 45px; object-fit: contain; }
+        
+        table input[type="text"] { width: 100%; height: 35px; border: none; background: transparent; text-align: center; font-size: 12px; outline: none; }
+        table input[type="text"]:focus { background: #fffde7; }
+
+        /* Câu 7: Giữ nguyên bố cục ngang trên mọi thiết bị */
+        .mushroom-exercise { 
+            display: flex; 
+            align-items: center; 
+            justify-content: center; 
+            gap: 15px; 
+            margin: 20px auto; 
+            width: 100%;
+            overflow-x: auto;
+            padding-bottom: 10px;
+        }
+        .img-container { position: relative; flex: 0 0 250px; }
+        .img-container img { width: 100%; border-radius: 8px; border: 2px solid var(--accent-orange); }
+
+        .arrow { position: absolute; height: 2px; background-color: red; z-index: 5; }
+        .arrow::after { content: ''; position: absolute; right: -4px; top: -4px; border-top: 5px solid transparent; border-bottom: 5px solid transparent; border-left: 8px solid red; }
+        
+        .arrow-mu { top: 22%; right: -30px; width: 40px; }
+        .arrow-than { top: 52%; right: -30px; width: 50px; }
+        .arrow-chan { bottom: 15%; right: -30px; width: 45px; }
+
+        .labels-container { display: flex; flex-direction: column; gap: 40px; flex: 0 0 70px; }
+        .tiny-input { width: 70px; padding: 8px; border: 2px solid #a5d6a7; border-radius: 5px; text-align: center; font-weight: bold; background: #f9f9f9; }
+
+        .btn-submit { display: block; width: 100%; max-width: 200px; margin: 20px auto; background: var(--accent-orange); color: white; border: none; padding: 12px; font-size: 1rem; font-weight: bold; border-radius: 50px; cursor: pointer; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>🍄 PHIẾU BÀI TẬP: KHÁM PHÁ THẾ GIỚI NẤM 🍄</h1>
+
+    <div class="student-info">
+        <div class="info-group"><label>Họ tên:</label><input type="text" id="student_name"></div>
+        <div class="info-group"><label>Lớp:</label><input type="text" id="student_class"></div>
+    </div>
+
+    <div class="question">
+        <label class="q-label">Câu 1: Xem clip và hoàn thành bảng đặc điểm các loại nấm:</label>
+        <div class="video-container">
+            <iframe src="https://drive.google.com/file/d/10CrlSZDtjIDGV_qjdZYHzMQupUf33NZv/preview"></iframe>
+        </div>
+        <div class="table-wrapper">
+            <table>
+                <tr><th>Loại nấm</th><th>Hình dáng</th><th>Màu sắc</th><th>Kích thước</th></tr>
+                <tr><td><img src="https://drive.google.com/thumbnail?id=1xrNCyWa8SQOgr5w19xE7w6TcyIhGC4-b" class="mushroom-thumb"><br><small>Nấm tai mèo</small></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+                <tr><td><img src="https://drive.google.com/thumbnail?id=19rmk6G_FvW68oZvYOD3GJwUpB7tXsCBP" class="mushroom-thumb"><br><small>Nấm rơm</small></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+                <tr><td><img src="https://drive.google.com/thumbnail?id=19HggWBvJEbivg-WgDWWMwCUDGeDryxkO" class="mushroom-thumb"><br><small>Nấm kim châm</small></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+                <tr><td><img src="https://drive.google.com/thumbnail?id=10x6gdUX5fdLS6cqhTwBDLnVBNtFBR6fo" class="mushroom-thumb"><br><small>Nấm linh chi</small></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+                <tr><td><img src="https://drive.google.com/thumbnail?id=1kTF9GuDCh5s5rkSWM2resWgHrmdFRVBE" class="mushroom-thumb"><br><small>Nấm mốc</small></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+                <tr><td><img src="https://drive.google.com/thumbnail?id=1xL6BIRtjTTaWV04I7vbF0wzPwVGLkuSu" class="mushroom-thumb"><br><small>Nấm men</small></td><td><input type="text"></td><td><input type="text"></td><td><input type="text"></td></tr>
+            </table>
+        </div>
+    </div>
+
+    <div class="question">
+        <label class="q-label">Câu 5: Nấm thường sống ở đâu?</label>
+        <div style="font-size: 14px;">
+            <label><input type="radio" name="q5" value="A"> A. Khô ráo</label><br>
+            <label><input type="radio" name="q5" value="B"> B. Ẩm ướt</label><br>
+            <label><input type="radio" name="q5" value="C"> C. Nhiều nắng</label><br>
+            <label><input type="radio" name="q5" value="D"> D. Nhiều chất dinh dưỡng (đất ẩm, rơm rạ, xác thực vật)</label>
+        </div>
+    </div>
+
+    <div class="question">
+        <label class="q-label">Câu 7: Điền tên các bộ phận của nấm vào ô trống:</label>
+        <div class="mushroom-exercise">
+            <div class="img-container">
+                <img src="https://drive.google.com/thumbnail?id=1fUtC9oDBBpG48g-XDQdxbbisY1lZoMIK" alt="Cấu tạo nấm">
+                <div class="arrow arrow-mu"></div>
+                <div class="arrow arrow-than"></div>
+                <div class="arrow arrow-chan"></div>
+            </div>
+            <div class="labels-container">
+                <input type="text" class="tiny-input" id="ans_mu">
+                <input type="text" class="tiny-input" id="ans_than">
+                <input type="text" class="tiny-input" id="ans_chan">
+            </div>
+        </div>
+    </div>
+
+    <button class="btn-submit" onclick="submitA()">NỘP BÀI</button>
+</div>
+
+<script>
+    function submitA() {
+        const name = document.getElementById('student_name').value.trim();
+        const lop = document.getElementById('student_class').value.trim();
+        if(!name) { alert("Em vui lòng nhập Họ tên!"); return; }
+
+        let score = (document.querySelector('input[name="q5"]:checked')?.value === "D" ? 1 : 0);
+        const check = (id, k) => document.getElementById(id).value.toLowerCase().includes(k) ? 1 : 0;
+        const correctCount = score + check('ans_mu', 'mũ') + check('ans_than', 'thân') + check('ans_chan', 'chân');
+
+        // Gửi email thống kê
+        const subject = encodeURIComponent(`BÀI TẬP NẤM: ${lop} - ${name}`);
+        const body = encodeURIComponent(`Học sinh: ${name}\nLớp: ${lop}\nĐiểm trắc nghiệm & cấu tạo: ${correctCount}/4`);
+        window.location.href = `mailto:ngocchau898@gmail.com?subject=${subject}&body=${body}`;
+
+        alert(`Nộp bài thành công! Điểm của em là ${correctCount}/4. Nhấn nút Gửi trong ứng dụng email để hoàn tất.`);
+    }
+</script>
+</body>
+</html>
